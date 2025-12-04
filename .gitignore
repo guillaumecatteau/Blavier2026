@@ -1,0 +1,41 @@
+
+/license.txt
+/readme.html
+/local-xdebuginfo.php
+
+# WordPress config
+wp-config.php
+
+# All-in-One WP Migration backups
+/wp-content/ai1wm-backups/
+
+# WordPress uploads
+/wp-content/uploads/
+
+# WordPress plugins (comment out if you want to track specific plugins)
+/wp-content/plugins/
+
+# WordPress upgrade folder
+/wp-content/upgrade/
+
+# WordPress cache and languages
+/wp-content/cache/
+/wp-content/languages/
+
+# Keep custom theme (uncomment theme folder you want to track)
+# /wp-content/themes/*
+# !/wp-content/themes/blavier-local/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
